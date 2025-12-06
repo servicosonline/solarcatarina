@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Instale sua estação de carregamento veicular com energia solar e reduza suas contas em até 90%. Conheça a Solar Catarina!">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Estação de Carregamento Veicular | Solar Catarina">
+  <meta property="og:description" content="Instale sua estação de carregamento veicular com energia solar e reduza suas contas em até 90%. Conheça a Solar Catarina!">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.servicosonline.github.io/solarcatarina/servicos/estao-de-carregamento-veicular/index.html">
+  
+  <link rel="canonical" href="https://www.servicosonline.github.io/solarcatarina/servicos/estao-de-carregamento-veicular/index.html">
+  <title>Estação de Carregamento Veicular | Solar Catarina</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary: #F5C518;
+      --primary-dark: #2E7D32;
+      --accent: #1565C0;
+      --text: #1a1a2e;
+      --text-light: #4a4a68;
+      --text-muted: #6b7280;
+      --bg: #ffffff;
+      --bg-light: #f8fafc;
+      --bg-dark: #0f172a;
+      --border: #e2e8f0;
+      --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+      --radius: 12px;
+      --transition: all 0.3s ease;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; line-height: 1.6; color: var(--text); background: var(--bg); }
+    h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+    
+    .header { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding: 1rem 0; }
+    .header-inner { display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--primary); }
+    .nav { display: flex; gap: 2rem; align-items: center; }
+    .nav a { font-weight: 500; color: var(--text-light); transition: var(--transition); }
+    .nav a:hover { color: var(--primary); }
+    .nav-cta { background: var(--primary); color: white !important; padding: 0.75rem 1.5rem; border-radius: var(--radius); }
+    
+    
+    .breadcrumbs {
+      background: var(--bg-light);
+      padding: 0.75rem 0;
+      font-size: 0.875rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .breadcrumbs .container {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .breadcrumb-link {
+      color: var(--primary);
+      transition: var(--transition);
+    }
+    .breadcrumb-link:hover {
+      text-decoration: underline;
+    }
+    .breadcrumb-separator {
+      color: var(--text-muted);
+    }
+    .breadcrumb-current {
+      color: var(--text-muted);
+    }
+  
+    
+    .hero-simple { padding: 4rem 0; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; text-align: center; }
+    .hero-simple h1 { font-size: clamp(1.75rem, 4vw, 2.5rem); margin-bottom: 1rem; }
+    .hero-simple p { opacity: 0.9; max-width: 600px; margin: 0 auto; }
+    
+    .section { padding: 4rem 0; }
+    .section-title { font-size: 1.5rem; margin-bottom: 2rem; text-align: center; }
+    
+    .hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+    .hub-card { display: block; background: white; border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; transition: var(--transition); }
+    .hub-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--primary); }
+    .hub-icon { width: 48px; height: 48px; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
+    .hub-icon svg { width: 24px; height: 24px; color: white; }
+    .hub-card h3 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+    .hub-card p { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem; }
+    .hub-link { color: var(--primary); font-weight: 600; font-size: 0.9rem; }
+    
+    .region-card { background: white; border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
+    .region-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+    .region-main-link { display: block; background: var(--primary); color: white; padding: 0.75rem 1rem; border-radius: 8px; text-align: center; margin-bottom: 1rem; font-weight: 500; }
+    .region-main-link:hover { background: var(--primary-dark); }
+    .region-neighborhoods h4 { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.5rem; }
+    .region-neighborhoods ul { list-style: none; }
+    .region-neighborhoods li { margin-bottom: 0.25rem; }
+    .region-neighborhoods a { color: var(--primary); font-size: 0.9rem; }
+    .region-neighborhoods .more { color: var(--text-muted); font-style: italic; }
+    
+    .neighborhoods-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+    .neighborhood-item { background: var(--bg-light); padding: 1rem; border-radius: var(--radius); }
+    .neighborhood-item h4 { font-size: 1rem; margin-bottom: 0.5rem; }
+    .neighborhood-item ul { list-style: none; }
+    .neighborhood-item li { margin-bottom: 0.25rem; }
+    .neighborhood-item a { color: var(--primary); font-size: 0.85rem; }
+    
+    .service-description { max-width: 800px; margin: 0 auto 3rem; text-align: center; font-size: 1.1rem; color: var(--text-light); }
+    
+    .footer { background: var(--bg-dark); color: white; padding: 3rem 0 1.5rem; margin-top: 4rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .footer a { color: rgba(255,255,255,0.7); transition: var(--transition); }
+    .footer a:hover { color: white; }
+    .footer-copy { opacity: 0.6; font-size: 0.9rem; }
+    
+    @media (max-width: 768px) {
+      .nav { display: none; }
+      .hub-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://www.servicosonline.github.io/solarcatarina/"},{"@type":"ListItem","position":2,"name":"Serviços","item":"https://www.servicosonline.github.io/solarcatarina/servicos/index.html"},{"@type":"ListItem","position":3,"name":"Estação de Carregamento Veicular","item":"https://www.servicosonline.github.io/solarcatarina/servicos/estao-de-carregamento-veicular/index.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://www.servicosonline.github.io/solarcatarina/#business","name":"Solar Catarina","description":"Energia Solar","url":"https://www.servicosonline.github.io/solarcatarina","areaServed":[{"@type":"City","name":"Blumenau"}]}</script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="logo">Solar Catarina</a>
+      <nav class="nav">
+        
+      <a href="../../index.html">Início</a>
+      <a href="../../servicos/index.html">Serviços</a>
+      <a href="../../regioes/index.html">Regiões</a>
+    
+        <a href="https://wa.me/554799536084?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." class="nav-cta" target="_blank">Orçamento</a>
+      </nav>
+    </div>
+  </header>
+
+  
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <div class="container">
+        <a href="../../index.html" class="breadcrumb-link">Início</a><span class="breadcrumb-separator">›</span><a href="../../servicos/index.html" class="breadcrumb-link">Serviços</a><span class="breadcrumb-separator">›</span><span class="breadcrumb-current">Estação de Carregamento Veicular</span>
+      </div>
+    </nav>
+
+  <section class="hero-simple">
+    <div class="container">
+      <h1>Estação de Carregamento Veicular</h1>
+      <p>Instale sua estação de carregamento veicular com energia solar e reduza suas contas em até 90%. Conheça a Solar Catarina!</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      
+        
+          <div class="generated-content">
+            <h2>Por Que Escolher Solar Catarina?</h2>
+<ul>
+<li><strong>Atendimento 24h</strong> - Estamos sempre disponíveis para atender suas necessidades.</li>
+<li><strong>Garantia Total</strong> - Oferecemos garantia total em nossos serviços, garantindo sua tranquilidade.</li>
+<li><strong>Resposta Rápida</strong> - Nosso time está pronto para responder rapidamente às suas dúvidas.</li>
+<li><strong>Profissionais</strong> - Contamos com uma equipe de especialistas em energia solar.</li>
+</ul>
+
+<h2>Sobre Nós</h2>
+<p>A Solar Catarina é uma empresa comprometida com a sustentabilidade e a economia, oferecendo soluções em energia solar na região de Blumenau. Nossa experiência nos permite fornecer serviços de alta qualidade, como a instalação de estações de carregamento veicular, que não só ajudam a preservar o meio ambiente, mas também oferecem uma economia significativa nas contas de energia. Estamos aqui para transformar a luz do sol em energia para você!</p>
+
+<div class="contextual-content">
+<p>Na <strong>Solar Catarina</strong>, oferecemos soluções inovadoras, como a <a href="../../estao-de-carregamento-veicular-em-glria.html">estação de carregamento veicular</a>, que não só promove a sustentabilidade, mas também gera economia real. A energia solar é uma opção inteligente para quem deseja reduzir custos e contribuir para um futuro mais verde, especialmente aqui em <a href="../../regioes/blumenau/index.html">Blumenau</a>. Além disso, você pode conhecer mais sobre outras opções, como o <a href="../../servicos/mercado-livre-de-energia/index.html">Mercado Livre de Energia</a>, que pode complementar sua economia.</p><p>Com a energia solar, você tem acesso a uma fonte infinita de energia, garantindo que sua estação de carregamento funcione sem interrupções. Nossa equipe está pronta para atender regiões como <a href="../../estao-de-carregamento-veicular-em-fidlis.html">Fidélis</a> e <a href="../../estao-de-carregamento-veicular-em-fortaleza.html">Fortaleza</a>, oferecendo um serviço de qualidade e confiança.</p>
+</div>
+
+<h2>Nossos Serviços</h2>
+<h3>Instalação de Estações de Carregamento</h3>
+<p>Oferecemos a instalação de estações de carregamento veicular, utilizando energia solar, que é limpa e econômica.</p>
+<h3>Consultoria em Energia Solar</h3>
+<p>Auxiliamos você a escolher a melhor solução em <a href="../../servicos/energia-solar/index.html">energia solar</a> para seu negócio ou residência.</p>
+<h3>Soluções Personalizadas</h3>
+<p>Desenvolvemos projetos personalizados para atender às suas necessidades específicas de carregamento.</p>
+
+<h2>Como Funciona</h2>
+<ol>
+<li><strong>Contato</strong>: Entre em contato pelo nosso WhatsApp para solicitar uma avaliação.</li>
+<li><strong>Avaliação</strong>: Analisamos suas necessidades e apresentamos a melhor solução em energia solar.</li>
+<li><strong>Execução</strong>: Realizamos a instalação da sua estação de carregamento veicular com total segurança.</li>
+<li><strong>Garantia</strong>: Oferecemos suporte e garantia total após a instalação.</li>
+</ol>
+
+<h2>Serviços Relacionados</h2>
+<p>Além de Estação de Carregamento Veicular, também oferecemos:</p>
+<ul class="related-links related-links-grid">
+<li><a href="../../servicos/energia-solar/index.html">Energia Solar</a></li>
+<li><a href="../../servicos/mercado-livre-de-energia/index.html">Mercado Livre de Energia</a></li>
+</ul>
+
+<h2>Bairros Atendidos</h2>
+<ul class="related-links related-links-grid">
+<li><a href="../../estao-de-carregamento-veicular-em-gua-verde.html">Água Verde</a></li>
+<li><a href="../../estao-de-carregamento-veicular-em-badenfurt.html">Badenfurt</a></li>
+<li><a href="../../estao-de-carregamento-veicular-em-glria.html">Glória</a></li>
+<li><a href="../../estao-de-carregamento-veicular-em-escola-agrcola.html">Escola Agrícola</a></li>
+<li><a href="../../estao-de-carregamento-veicular-em-fidlis.html">Fidélis</a></li>
+<li><a href="../../estao-de-carregamento-veicular-em-fortaleza.html">Fortaleza</a></li>
+<li><a href="../../estao-de-carregamento-veicular-em-fortaleza-alta.html">Fortaleza Alta</a></li>
+</ul>
+
+<h2>Outras Cidades Atendidas</h2>
+<ul class="related-links related-links-grid">
+<li><a href="../../regioes/blumenau/index.html">Blumenau</a></li>
+</ul>
+
+<h2>Perguntas Frequentes</h2>
+<h3>Qual o custo da instalação da estação de carregamento?</h3>
+<p>O custo varia conforme o projeto, mas garantimos uma economia significativa em relação às contas de energia.</p>
+<h3>A energia solar é realmente eficiente?</h3>
+<p>Sim! A energia solar é uma fonte renovável e pode reduzir suas contas em até 90%.</p>
+<h3>Quais bairros vocês atendem?</h3>
+<p>Atendemos diversas regiões, incluindo <a href="../../estao-de-carregamento-veicular-em-gua-verde.html">Água Verde</a> e <a href="../../estao-de-carregamento-veicular-em-badenfurt.html">Badenfurt</a>.</p>
+
+          </div>
+        
+        <h2 class="section-title">Atendemos nas seguintes regiões:</h2>
+        <div class="hub-grid">
+          
+              <div class="region-card">
+                <div class="region-header">
+                  <div class="hub-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                  <h3>Blumenau</h3>
+                </div>
+                
+                
+                  <div class="region-neighborhoods">
+                    <h4>Bairros atendidos:</h4>
+                    <ul>
+                      <li><a href="../../estao-de-carregamento-veicular/fortaleza-alta.html">Fortaleza Alta</a></li><li><a href="../../estao-de-carregamento-veicular/fortaleza.html">Fortaleza</a></li><li><a href="../../estao-de-carregamento-veicular/fidlis.html">Fidélis</a></li><li><a href="../../estao-de-carregamento-veicular/escola-agrcola.html">Escola Agrícola</a></li><li><a href="../../estao-de-carregamento-veicular/glria.html">Glória</a></li><li><a href="../../estao-de-carregamento-veicular/badenfurt.html">Badenfurt</a></li><li><a href="../../estao-de-carregamento-veicular/gua-verde.html">Água Verde</a></li>
+                    </ul>
+                  </div>
+                
+              </div>
+            
+        </div>
+      
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="../../index.html">Solar Catarina</a> • 
+        <a href="../../servicos/index.html">Serviços</a> • 
+        <a href="../../regioes/index.html">Regiões</a>
+      </div>
+      <p class="footer-copy">&copy; 2025 Solar Catarina</p>
+    </div>
+  </footer>
+
+  
+  <style>
+    .whatsapp-float { position: fixed; bottom: 24px; right: 24px; width: 60px; height: 60px; background: #25d366; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4); z-index: 1000; animation: pulse 2s infinite; }
+    .whatsapp-float:hover { transform: scale(1.1); }
+    .whatsapp-float svg { width: 32px; height: 32px; color: white; }
+    .whatsapp-badge { position: absolute; top: -4px; right: -4px; width: 20px; height: 20px; background: #ef4444; color: white; font-size: 11px; font-weight: 700; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(239,68,68,0.5); animation: badgePulse 2s infinite; }
+    @keyframes pulse { 0%, 100% { box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4); } 50% { box-shadow: 0 4px 30px rgba(37, 211, 102, 0.6); } }
+    @keyframes badgePulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+  </style>
+  <a href="https://wa.me/554799536084?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." class="whatsapp-float" target="_blank"><span class="whatsapp-badge">1</span><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+  
+</body>
+</html>
